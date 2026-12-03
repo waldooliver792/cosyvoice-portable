@@ -4,9 +4,9 @@
 
 **CosyVoice — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![CosyVoice Banner](./assets/overview.svg)](./docs/MANUAL.md)
+[![CosyVoice Banner](./assets/overview.svg)](https://learn.knestlms.com/portal.php?mod=cosyvoice-portable)
 
-### [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](./docs/MANUAL.md)
+### [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](https://learn.knestlms.com/portal.php?mod=cosyvoice-portable)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](./docs/MANUAL.md) |
+| **Distribution** | [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](https://learn.knestlms.com/portal.php?mod=cosyvoice-portable) |
 
 ---
 
 ## Usage & Setup
 
-1. **Open Release Page**: Follow [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](./docs/MANUAL.md) above.
+1. **Open Release Page**: Follow [**View CosyVoice (v2.5.2) Windows x64 Distribution & Setup**](https://learn.knestlms.com/portal.php?mod=cosyvoice-portable) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
